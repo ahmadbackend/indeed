@@ -1,0 +1,5 @@
+{
+  "what": "software engineer",
+  "location": { "where": "Cairo, Egypt", "radius": 25, "radiusUnit": "MILES" },
+  "limit": 10
+}

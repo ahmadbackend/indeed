@@ -1,0 +1,60 @@
+query SearchCairoSwe(
+  $what: String!
+  $location: JobSearchLocationInput
+  $limit: Int!
+) {
+  jobSearch(
+    what: $what
+    location: $location
+    limit: $limit
+    sort: RELEVANCE
+  ) {
+    estimatedTotalResultsCount
+    estimatedTotalResultsCountType
+    pageInfo { nextCursor }
+    results {
+      trackingKey
+      snippet(highlight: false) { text }
+      job {
+        key
+        url
+        displayTitle
+        normalizedTitle
+        language
+        datePublished
+        expired
+        source { name }
+        employer {
+          name
+          relativeCompanyPageUrl
+          dossier {
+            links {
+              corporateWebsite
+              facebook
+              twitter
+              instagram
+            }
+          }
+        }
+        location {
+          city
+          admin1Name
+          countryCode
+          countryName
+          formatted { long short }
+          latitude
+          longitude
+        }
+        compensation {
+          formattedText
+          currencyCode
+        }
+        description { text }
+        indeedApply {
+          scopes
+          applyLink(property: INDEED) { url }
+        }
+      }
+    }
+  }
+}

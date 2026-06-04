@@ -1,0 +1,696 @@
+{
+  "data": {
+    "jobSearch": {
+      "estimatedTotalResultsCount": 602,
+      "estimatedTotalResultsCountType": "EXACT",
+      "pageInfo": {
+        "nextCursor": "AAoAAQAKAAAAAAAAAAAAAAACXKDGyAEBAQYA2KVU1IJ7YVxMlqcOyFAJFDES7yPy6p+v1A=="
+      },
+      "results": [
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-90404390ab915776",
+          "snippet": null,
+          "job": {
+            "key": "90404390ab915776",
+            "url": "https://jobs.worley.com/careers/job/1133913415501",
+            "displayTitle": "Senior Mechanical Engineer",
+            "normalizedTitle": "senior mechanical engineer",
+            "language": "en",
+            "datePublished": 1779512400000,
+            "expired": false,
+            "source": {
+              "name": "Worley"
+            },
+            "employer": {
+              "name": "Worley",
+              "relativeCompanyPageUrl": "/cmp/Worley",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "https://www.worley.com/",
+                  "facebook": "https://www.facebook.com/WorleyECR",
+                  "twitter": "https://twitter.com/Worley_ECR",
+                  "instagram": null
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "About us\n\nWorley is a global company of energy, chemicals and resources experts headquartered in Australia. We partner with our customers to deliver projects and create value across the life of their assets. We specialize in consulting, engineering, procurement and construction across the project lifecycle, with services extending through to operations and decommissioning. Leveraging extensive experience and AI-enabled delivery, we support customers in navigating complexity as they meet today's needs and transition to more sustainable solutions.\n\nDuties and Responsibilities\n\nReviews and evaluates technical documentation, engineering studies and O&M documentation related to Turbine Island mechanical systems (e.g., steam supply, feedwater, and auxiliary systems).\nAssesses system performance, design compliance, and integration across disciplines within Turbine Island scope.\nReviews analyses such as Flow Analysis, Piping Stress Analysis, and Finite Element Analysis pertinent to Turbine Island operations.\nContributes to and evaluates testing, commissioning, and O&M documentation for Turbine Island systems.\nMonitors construction and ensures Turbine Island installations are compliant with design and quality standards.\nEnsures all Turbine Island-related technical changes follow established requirements, processes and procedures.\nPrepares and reviews correspondence, statements and technical reports related to Turbine Island mechanical systems.\nDevelops training materials and delivers training sessions specific to Turbine Island design, operation, and engineering principles.\nProvides technical input and coordination support to project stakeholders.\n\nExperience and Qualifications\n\nBachelor’s degree required (Master’s degree beneficial) in mechanical engineering, specializing in Power Generation and Energy.\nStrong technical skills; 8+ years of experience in mechanical engineering on large scale projects or in nuclear power plant development. Nuclear power industry related experience is required.\nKnowledge of water properties (working with the I-S and derivative T-S diagram), thermodynamic, thermohydraulic and hydrodynamic.\nKnowledge of vessels operating under pressure and vacuum, rotating equipment (pumps, fans and compressors), valves, heat exchanger installations and associated equipment, fittings and pipelines.\nFamiliar with design, manufacturing, testing and operational codes and standards for systems under pressure, ventilation, lifting equipment and fire suppression.\nFamiliar with principles and means of measurement and control of thermohydraulic processes.\n\n2D and 3D CAD, CAM, Flow Analysis, Piping Stress Analysis, Finite Element programs software experience is beneficial.\n\n Special Job Requirements\n\nAbility to analyze, communicate, influence and persuade.\nStrong written and verbal communication skills in English are essential; understanding of Russian and/or Arabic is a plus.\nProactive team player, proven to be effective in a multi-cultural environment.\nOrganized and disciplined.\n\nMoving forward together\n\nWe want our people to be energized and empowered to drive sustainable impact. So, our focus is on a values-inspired culture that unlocks brilliance through belonging, connection and innovation. We're building a diverse, inclusive and respectful workplace. Creating a space where everyone feels they belong, can be themselves, and are heard.\n\nAnd we're not just talking about it; we're doing it. We're reskilling our people, leveraging transferable skills, and supporting the transition of our workforce to become experts in today's low carbon energy infrastructure and technology. Whatever your ambition, there's a path for you here.\n\nAnd there's no barrier to your potential career success. Join us to broaden your horizons, explore diverse opportunities, and be part of delivering sustainable change."
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-2fe0657fa672ac73",
+          "snippet": null,
+          "job": {
+            "key": "2fe0657fa672ac73",
+            "url": "https://jobs.worley.com/careers/job/1133913415404",
+            "displayTitle": "Commissioning Engineer",
+            "normalizedTitle": "commissioning engineer",
+            "language": "en",
+            "datePublished": 1779512400000,
+            "expired": false,
+            "source": {
+              "name": "Worley"
+            },
+            "employer": {
+              "name": "Worley",
+              "relativeCompanyPageUrl": "/cmp/Worley",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "https://www.worley.com/",
+                  "facebook": "https://www.facebook.com/WorleyECR",
+                  "twitter": "https://twitter.com/Worley_ECR",
+                  "instagram": null
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "About us\n\nWorley is a global company of energy, chemicals and resources experts headquartered in Australia. We partner with our customers to deliver projects and create value across the life of their assets. We specialize in consulting, engineering, procurement and construction across the project lifecycle, with services extending through to operations and decommissioning. Leveraging extensive experience and AI-enabled delivery, we support customers in navigating complexity as they meet today's needs and transition to more sustainable solutions.\n\nAs a Senior Commissioning Engineer (Turbine Island) you will be responsible to provide technical input support and guidance on a nuclear project, having direct interface with the Customer and within Worley team.\n\nDuties and Responsibilities\n\nSupport the review and evaluation of as-built documentation and engineering studies documentation related to Turbine Island mechanical systems.\nParticipates in the review and execution of methodologies, commissioning procedures and schedules for Turbine Island mechanical systems, ensuring readiness for operational handover.\nSupports the development, review and validation of commissioning, operating and maintenance procedures.\nAttends project meetings on Commissioning issues, participates in the work of relevant commissioning working groups for the Customer.\nCoordinates with commissioning and engineering teams to resolve technical issues arising during system start-up and performance testing.\nVerifies that system functionality, safety interlocks, and operational parameters meet design intent and regulatory requirements.\nProvides engineering support during initial operation phases, including troubleshooting and optimization of Turbine Island systems.\nReviews and validates commissioning records, test reports, and system acceptance documentation for completeness and compliance.\nReview training materials and training records specific to Turbine Island design, operation, and engineering principles.\n\nExperience and Qualifications\nBachelor’s degree required (Master’s degree beneficial) in mechanical engineering, specializing in Power Generation and Energy.\nStrong technical skills; 8+ years of experience in mechanical engineering in nuclear power plant development.\nExperience in commissioning nuclear power plants is required.\nKnowledge of water properties (working with the I-S and derivative T-S diagram), thermodynamic, thermohydraulic and hydrodynamic.\nKnowledge of vessels operating under pressure and vacuum, rotating equipment (pumps, fans and compressors), valves, heat exchanger installations and associated equipment, fittings and pipelines.\nFamiliarity with design, manufacturing, testing and operational codes and standards for systems under pressure and ventilation.\nFamiliarity with principles and means of measurement and control of thermohydraulic processes.\n2D and 3D CAD, CAM, Flow Analysis, Piping Stress Analysis, Finite Element programs software experience is beneficial.\n\nSpecial Job Requirements\nAbility to analyze, communicate, influence and persuade.\nStrong written and verbal communication skills in English are essential; understanding of Russian and/or Arabic is a plus.\nProactive team player, proven to be effective in a multi-cultural environment.\nAbility to analyze, communicate, influence and persuade.\nStrong written and verbal communication skills in English are essential; understanding of Russian and/or Arabic is a plus.\nProactive team player, proven to be effective in a multi-cultural environment.\n\nMoving forward together\n\nWe want our people to be energized and empowered to drive sustainable impact. So, our focus is on a values-inspired culture that unlocks brilliance through belonging, connection and innovation. We're building a diverse, inclusive and respectful workplace. Creating a space where everyone feels they belong, can be themselves, and are heard.\n\nAnd we're not just talking about it; we're doing it. We're reskilling our people, leveraging transferable skills, and supporting the transition of our workforce to become experts in today's low carbon energy infrastructure and technology. Whatever your ambition, there's a path for you here.\n\nAnd there's no barrier to your potential career success. Join us to broaden your horizons, explore diverse opportunities, and be part of delivering sustainable change."
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-a1a7657360e2b67b",
+          "snippet": null,
+          "job": {
+            "key": "a1a7657360e2b67b",
+            "url": "https://jobs.worley.com/careers/job/1133913417205",
+            "displayTitle": "Senior Engineer",
+            "normalizedTitle": "senior engineer",
+            "language": "en",
+            "datePublished": 1779512400000,
+            "expired": false,
+            "source": {
+              "name": "Worley"
+            },
+            "employer": {
+              "name": "Worley",
+              "relativeCompanyPageUrl": "/cmp/Worley",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "https://www.worley.com/",
+                  "facebook": "https://www.facebook.com/WorleyECR",
+                  "twitter": "https://twitter.com/Worley_ECR",
+                  "instagram": null
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "About us\n\nWorley is a global company of energy, chemicals and resources experts headquartered in Australia. We partner with our customers to deliver projects and create value across the life of their assets. We specialize in consulting, engineering, procurement and construction across the project lifecycle, with services extending through to operations and decommissioning. Leveraging extensive experience and AI-enabled delivery, we support customers in navigating complexity as they meet today's needs and transition to more sustainable solutions.\n\nThe Senior Radiation Protection Engineer provides specialist technical expertise to support nuclear safety and radiation protection activities on a major international project, where Worley acts as the Customer’s Technical Consultant. The role interfaces directly with the Customer, contributing to technical reviews, commissioning activities, and operational readiness, while also supporting capability development and knowledge transfer.\nDuties and Responsibilities\nProvide technical expertise and support in radiation protection, including documentation review, commissioning, and operational readiness.\nReview design, safety, and technical documentation to ensure compliance with project requirements, codes, and standards.\nSupport commissioning through review of test programs, procedures, and system readiness.\nInterface with the Customer, contractors, and stakeholders in technical discussions and meetings.\nCoordinate with engineering disciplines and project teams to ensure integrated project delivery.\nReview as-built documentation and system changes for alignment with approved design basis.\nContribute to operational readiness assessments, including processes, procedures, and organizational setup.\nPrepare technical reports, comments, and correspondence related to radiation protection and safety.\nExperience and Qualifications\n\nBachelor’s degree required (Master’s degree preferred) in Radiology, Nuclear Engineering, or Nuclear Physics.\n8+ years of experience in radiation protection engineering in the nuclear energy industry.\nThorough understanding of radioactivity measurement.\nExperience with MERCURAD, PANTHERE, MicroShield or similar dose rate software is recommended.\n\nSpecial Job Requirements\n\nAbility to analyze, communicate, influence, and persuade.\n\nStrong written and verbal communication skills in English; Russian and/or Arabic is a plus.\n\nProactive team player effective in a multi-cultural environment.\n\nOrganized and disciplined.\n\nMoving forward together\n\nWe want our people to be energized and empowered to drive sustainable impact. So, our focus is on a values-inspired culture that unlocks brilliance through belonging, connection and innovation. We're building a diverse, inclusive and respectful workplace. Creating a space where everyone feels they belong, can be themselves, and are heard.\n\nAnd we're not just talking about it; we're doing it. We're reskilling our people, leveraging transferable skills, and supporting the transition of our workforce to become experts in today's low carbon energy infrastructure and technology. Whatever your ambition, there's a path for you here.\n\nAnd there's no barrier to your potential career success. Join us to broaden your horizons, explore diverse opportunities, and be part of delivering sustainable change."
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-e45c0bbb59645f83",
+          "snippet": null,
+          "job": {
+            "key": "e45c0bbb59645f83",
+            "url": "https://www.nge-recrute.fr/offre/2026-23817",
+            "displayTitle": "Quality Engineer",
+            "normalizedTitle": "quality engineer",
+            "language": "en",
+            "datePublished": 1779512400000,
+            "expired": false,
+            "source": {
+              "name": "Groupe NGE"
+            },
+            "employer": {
+              "name": "GROUPE NGE",
+              "relativeCompanyPageUrl": "/cmp/Groupe-Nge",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "https://www.nge.fr/",
+                  "facebook": "",
+                  "twitter": "https://twitter.com/groupe_NGE",
+                  "instagram": null
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "CDI\nLocalisation :\nEgypte, , , Cairo\nDomaine :\nQualité et performance\nPublié le :\n23/05/26\nParticiper à la construction et à la rénovation d'infrastructures au service des territoires. Rejoindre un Groupe en plein développement en France et à l'international (5 milliards d'euros de chiffre d'affaires). Intégrer une entreprise composée de près de 27 000 femmes et hommes réunis autour de 3 valeurs fortes : l'unité, la transparence et l'ambition. Accepter de vivre une expérience riche en rejoignant des équipes de passionnés.\n\nDescriptif\n\nTSO, a subsidiary of the French NGE Group, is a global leader in rail infrastructure projects across Europe, the Middle East, Africa, and Latin America.\nWe deliver major international projects and offer a professional environment with strong growth and development opportunities.\n\nTSO Egypt– High-Speed Rail Project (Ain Sokha – El Alamein).\n\nProfil recherché\n\nJob Requirements:\n\nStrong understanding of railway construction principles and best practices.\nProficient in reading and interpreting construction plans and specifications.\nExcellent communication, interpersonal, and collaboration skills.\nAbility to work independently and as part of a team in a fast-paced environment.\nStrong attention to detail and a commitment to quality.\n\nAnd responsible for the following:\n\nDeveloping and implementing quality standards and control systems\nMonitoring and analyzing quality performance.\nInspecting and testing materials, equipment, processes, and products to ensure quality specifications are met.\nDetermining general and specific quality requirements for products.\nCreating manual and automated software tests to identify functionality issues.\nAnalyzing testing results and implementing or communicating solutions to developers.\nParticipating in meetings with other members of the team to discuss issues or problems with products or\nprocesses.\nAccurate reports on quality control activities performed by assigning them to an area or department for further processing as per required timeframes, as well as ensuring product delivery date to customers with due dates.\nIdentify problems within the processes for review or cancel manufacturing when needed.\nMonitoring and checking for abnormalities in products, out of specification requirements and non-conformities.\nCorrecting problems when found by identifying resources, problem resolution procedure and corrective action plan when necessary.\nDeveloping quality control plans to eliminate existing or probable defects before production takes place.\nEnsuring that products meet the required standards and specifications consistently.\nMonitoring the progress of corrective actions when product defects are identified by confirming completion dates.\nConducting product inspection if deemed necessary as well as evaluating data to determine the possible causes of problematic situations with the help of other departments as needed.\n\nPourquoi nous rejoindre ?\n\nAnnual Bonus.\nFamily Medical Insurance.\nLife Insurance.\nProfessional development and career growth.\nOpportunity for international training & external mobility.\nTransportation from / to site."
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-7c8b47ce5504c214",
+          "snippet": null,
+          "job": {
+            "key": "7c8b47ce5504c214",
+            "url": "https://jobs.codilime.com/jobs/7779659-sase-automation-engineer",
+            "displayTitle": "Automation Engineer",
+            "normalizedTitle": "automation engineer",
+            "language": "en",
+            "datePublished": 1779426000000,
+            "expired": false,
+            "source": {
+              "name": "Codilime"
+            },
+            "employer": {
+              "name": "Codilime",
+              "relativeCompanyPageUrl": "/cmp/Codilime",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "http://www.codilime.com",
+                  "facebook": null,
+                  "twitter": null,
+                  "instagram": null
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "Get to know us better\n\nCodiLime is a software and network engineering industry expert and the first-choice service partner for top global networking hardware providers, software providers and telecoms. We create proofs-of-concept, help our clients build new products, nurture existing ones and provide services in production environments. Our clients include both tech startups and big players in various industries and geographic locations (US, Japan, Israel, Europe).\n\nWhile no longer a startup - we have 250+ people on board and have been operating since 2011 we’ve kept our people-oriented culture. Our values are simple:\n\nAct to deliver.\n\nDisrupt to grow.\n\nTeam up to win.\n\nThe project and the team\n\nWe are a team of Devops/Network Engineers working on automated security platforms’ configuration migration workflow and client side implementations. Our Engineers support projects with their expert knowledge of networks and hands-on experience to deliver a working service from start to finish.\n\nOther things to know:\n\nEvery team member gets onboarded via an online training course which includes a case study, live training sessions, lab and individual assignments\n\nWe are working in a multi-vendor environment\n\nWe collaborate closely with Professional Services engineers on the customer side\n\nThe client is based in the US\n\nWe work on multiple interesting projects at the same time, so it may happen that we’ll invite you to the interview for another project if we see that your competencies and profile are well-suited for it.\n\nYour role\n\nAs a part of the project team, you will be responsible for:\n\nImplementation and migration of Secure Access Service Edge (SASE) components configuration to the Customer’s security platform\n\nAnalysis of the Customer’s network environment and creating customized migration workflows\n\nCooperation with the Development team creating automation software for migrations\n\nWorking with the Customer to deliver a working solution\n\nDo we have a match?\n\nAs a SASE Automation Engineer you should ideally meet the following criteria:\n\n3+ years of experience as a network engineer or similar role\n\nKnowledge of WAN technologies (SD-WAN, VPN)\n\nFamiliarity with SASE architecture and providers\n\nExperience in deployment of SASE solutions using different vendors/providers in particular Netskope, Zscaler, Palo Alto Networks\n\nWorking knowledge of networks (routing, tunneling) and network security (NGFW capabilities and configuration)\n\nNetwork automation hands-on experience (Python/Terraform/Ansible)\n\nFluency in English (B2 level minimum)\n\nWillingness to learn - you will face challenges that require creativity, individual solutions and teamwork\n\nWillingness to work flexible hours (covering maintenance windows in different time zones)\n\nBeyond the criteria above, we would appreciate the nice-to-haves:\n\nUnderstanding of DevOps tools and practices\n\nHands-on experience with Ansible, Docker, virtualization technologies\n\nHands-on experience with CI/CD pipelines\n\nUnderstanding of best practices in enterprise network security\n\nExperience with production grade deployments\n\nMore reasons to join us\n\nFlexible working hours and approach to work: fully remotely, in the office or hybrid\n\nProfessional growth supported by internal training sessions and a training budget\n\nSolid onboarding with a hands-on approach to give you an easy start\n\nA great atmosphere among professionals who are passionate about their work\n\nThe ability to change the project you work on"
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-199b82c26185fd6b",
+          "snippet": null,
+          "job": {
+            "key": "199b82c26185fd6b",
+            "url": "https://jobs.vodafone.com/careers/job/563018696812340?utm_source=indeed&domain=vodafone.com",
+            "displayTitle": "Senior Test Engineer",
+            "normalizedTitle": "senior test engineer",
+            "language": "en",
+            "datePublished": 1779080400000,
+            "expired": false,
+            "source": {
+              "name": "Vodafone"
+            },
+            "employer": {
+              "name": "VodafoneThree",
+              "relativeCompanyPageUrl": "/cmp/Vodafonethree",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "https://careers.vodafone.com/uk/",
+                  "facebook": "https://www.facebook.com/thevodafonegroup",
+                  "twitter": "https://twitter.com/VodafoneGroup",
+                  "instagram": "https://www.instagram.com/vodafone"
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "Who we are\n\nVOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation.\nAs the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability.\nWe work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal.\n#VOIS #BeUnrivalled #CreateTheFuture\n\nAbout this Role\n\nWe are seeking a highly skilled Senior Test Engineer who will play a key role in shaping and executing our testing strategy across critical products and platforms. The individual will design and maintain test plans, lead complex testing activities, and drive continual improvements in automation, quality standards, and engineering practices. This role is ideal for someone who has understanding and hands on experience of the Digital ecosystem ( Playwright, API, REST Assured) and knowledges in developments to automate things.\n\nWhat you’ll do\nDevelop and maintain automation frameworks for Playwright and API solutions.\nMentor junior test engineers and promote quality best practices.\nDesign, implement, review, and maintain test strategies, plans, and cases.\nLead testing activities for complex features or projects, working closely with developers and product owners.\nBuild, maintain, and execute automated and manual test suites.\nConduct performance, regression, functional, and integration testing.\nAnalyse and troubleshoot complex issues, providing clear and actionable defect reports.\nEnsure comprehensive test coverage through risk-based techniques and impact assessment.\nCollaborate in Agile/Scrum ceremonies, contributing to planning, reviews, and retrospectives.\nContinuously improve QA processes, tools, and operational efficiencies.\nLead defect triage meetings and partner with development teams to resolve issues.\nWrite and review clean, reusable automation code using OOP principles.\nWho you are\nBring 3+ years of experience in software testing or quality assurance.\nExpertise in automation tools including Playwright and API\nExperienced REST API testing tools such as REST Assured.\nFluent in English (B2 level or above).\nSkilled in automation testing\nBachelor’s degree in Computer Science, Electrical Engineering, or a related field.\nPossess strong experience of testing methodologies, tools, and QA processes.\nProficient in Agile/Scrum or DevOps environments.\nProficient in at least one programming or scripting language (e.g., Python, JavaScript, Java).\nStrong understanding of unit, integration, system, and user acceptance testing.\nFamiliar with CI/CD tools such as Azure DevOps or GitHub Actions.\nKnowledge of containerisation (Docker) and cloud platforms (AWS, Azure, or GCP) is a plus.\nExcellent communication, analytical thinking, and problem-solving abilities.\nRelevant certifications such as ISTQB Foundation or Agile Tester.\nNot a perfect fit?\n\nConcerned you may not meet every requirement? Vodafone is committed to creating an inclusive workplace where everyone can thrive. If you are excited about this role but your experience does not align exactly with every aspect of the job description, you are encouraged to apply. You may be the right candidate for this or another opportunity, and the recruitment team will support you in exploring where your skills fit best.\n\nWhat's in it for you\n\nWe want you to feel happy and fulfilled at work, without compromising the other things in life that matter to you. There are lots of ways we support this, including hybrid working and generous parental leave. You'll also get four Spirit Days a year to focus on your personal development and wellbeing, plus a host of other great benefits too.\n\nWhat skills you will learn\nJoin Us\n\nAt Vodafone, we’re not just shaping the future of connectivity for our customers – we’re shaping the future for everyone who joins our team. When you work with us, you’re part of a global mission to connect people, solve complex challenges, and create a sustainable and more inclusive world. If you want to grow your career whilst finding the perfect balance between work and life, Vodafone offers the opportunities to help you belong and make a real impact.\n\nAlert\n\nApply for Vodafone jobs only through the official Vodafone Careers website to avoid job scams and fraud.\n#JDEnhancedByTARA\n\nFollow us on social media and #StayConnected\nLinkedIn: https://www.linkedin.com/company/vois/\nFacebook: https://www.facebook.com/voisglobal\nInstagram: https://www.instagram.com/voisglobal/\nChat with our employees: https://lnkd.in/dpkrcvR2"
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-9b75457eaa2c96b8",
+          "snippet": null,
+          "job": {
+            "key": "9b75457eaa2c96b8",
+            "url": "https://jobs.egis-group.com/job/senior-bim-engineer-elv-in-cairo-jid-7305",
+            "displayTitle": "Senior Engineer",
+            "normalizedTitle": "senior engineer",
+            "language": "en",
+            "datePublished": 1779426000000,
+            "expired": false,
+            "source": {
+              "name": "Egis"
+            },
+            "employer": {
+              "name": "Egis Group",
+              "relativeCompanyPageUrl": "/cmp/Egis-Group",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "http://www.egis-group.com",
+                  "facebook": "https://www.facebook.com/egisgroup",
+                  "twitter": "https://twitter.com/egis",
+                  "instagram": "https://www.instagram.com/egisgroup"
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "Fixed-term Contract\nMid-Senior Level\nCairo\nTechnical Engineering\nAbout Us\n\nEgis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world.\n\nWith 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers.\n\nAbout the Role\n\nWe are seeking an experienced Senior BIM Engineer - ELV to join our dynamic team in Bengaluru, India. In this role, you will lead the development and coordination of Building Information Models with a specialized focus on Electrical, Lighting, and Ventilation systems. You will be responsible for ensuring seamless integration of ELV systems within complex building projects, driving efficiency through advanced BIM methodologies, and collaborating with multidisciplinary teams to deliver high-quality project outcomes.\n\nDevelop, manage, and coordinate comprehensive BIM models for ELV systems using industry-standard software such as Revit and Navisworks\nPerform detailed 3D modeling and clash detection to identify and resolve conflicts between ELV systems and other building components\nLead MEP coordination efforts, ensuring alignment with architectural and structural designs while maintaining technical accuracy\nAnalyze and document ELV system requirements in accordance with applicable building codes, standards, and project specifications\nMentor and guide junior BIM professionals, providing technical expertise and ensuring adherence to BIM standards and protocols\nPrepare and maintain comprehensive technical documentation, including BIM execution plans, coordination reports, and system specifications\nCollaborate with project managers, engineers, and contractors to optimize design solutions and streamline construction workflows\nConduct quality assurance reviews of BIM models to ensure data integrity, accuracy, and compliance with project requirements\nUtilize advanced BIM tools to generate construction drawings, schedules, and material takeoffs for ELV systems\nParticipate in project meetings and presentations, communicating complex technical information to stakeholders\n\nWhat do we need from you\n\nMinimum 5+ years of professional experience in BIM modeling and MEP coordination, with specific expertise in ELV systems\nAdvanced proficiency in BIM software platforms, including Autodesk Revit, Navisworks, and related modeling tools\nStrong knowledge of Electrical, Lighting, and Ventilation systems design, installation, and coordination\nDemonstrated expertise in 3D modeling, clash detection, and coordination workflows\nProficiency in AutoCAD and other design software\nComprehensive understanding of building codes, standards, and regulatory requirements applicable to ELV systems\nProven experience in leading technical teams and mentoring junior professionals\nStrong analytical and problem-solving skills with meticulous attention to detail\nExcellent organizational and project management capabilities\nProficiency in preparing technical documentation and BIM execution plans\nStrong communication and interpersonal skills with the ability to collaborate effectively across disciplines\nExperience with construction coordination and site implementation of BIM models\nFamiliarity with MEP systems integration and building performance analysis is preferred"
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-93c12ef138215e99",
+          "snippet": null,
+          "job": {
+            "key": "93c12ef138215e99",
+            "url": "https://jobs.smartrecruiters.com/EgisGroup/744000127830598-senior-bim-engineer-elv",
+            "displayTitle": "Senior Engineer",
+            "normalizedTitle": "senior engineer",
+            "language": "en",
+            "datePublished": 1779438421653,
+            "expired": false,
+            "source": {
+              "name": "Egis Group"
+            },
+            "employer": {
+              "name": "Egis Group",
+              "relativeCompanyPageUrl": "/cmp/Egis-Group",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "http://www.egis-group.com",
+                  "facebook": "https://www.facebook.com/egisgroup",
+                  "twitter": "https://twitter.com/egis",
+                  "instagram": "https://www.instagram.com/egisgroup"
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "Company Description\n\nEgis is an international player active in architecture, consulting, construction engineering and mobility services. We create and operate intelligent infrastructures and buildings that respond to the climate emergency and contribute to more balanced, sustainable and resilient territorial development. Operating in 100 countries, Egis puts the expertise of its 19,500 employees at the service of its clients and develops cutting-edge innovations accessible to all projects. Through its wide range of activities, Egis is a key player in the collective organisation of society and the living environment of citizens all over the world.\n\nWith 3,500 employees across 8 countries in the Middle East, Egis has delivered over 700 complex development projects, stimulating economic growth and enhancing quality of life. Ranked among the top ten firms in the Middle East by Engineering News Record (ENR), Egis is committed to sustainable development. The Group’s operations in the Middle East are built on strategic acquisitions and a deep understanding of local market conditions. Egis’ long history of providing comprehensive engineering, consulting, and project management services makes it a trusted partner for regional governments, investors, and developers.\n\nJob Description\n\nWe are seeking an experienced Senior BIM Engineer - ELV to join our dynamic team in Bengaluru, India. In this role, you will lead the development and coordination of Building Information Models with a specialized focus on Electrical, Lighting, and Ventilation systems. You will be responsible for ensuring seamless integration of ELV systems within complex building projects, driving efficiency through advanced BIM methodologies, and collaborating with multidisciplinary teams to deliver high-quality project outcomes.\n\nDevelop, manage, and coordinate comprehensive BIM models for ELV systems using industry-standard software such as Revit and Navisworks\nPerform detailed 3D modeling and clash detection to identify and resolve conflicts between ELV systems and other building components\nLead MEP coordination efforts, ensuring alignment with architectural and structural designs while maintaining technical accuracy\nAnalyze and document ELV system requirements in accordance with applicable building codes, standards, and project specifications\nMentor and guide junior BIM professionals, providing technical expertise and ensuring adherence to BIM standards and protocols\nPrepare and maintain comprehensive technical documentation, including BIM execution plans, coordination reports, and system specifications\nCollaborate with project managers, engineers, and contractors to optimize design solutions and streamline construction workflows\nConduct quality assurance reviews of BIM models to ensure data integrity, accuracy, and compliance with project requirements\nUtilize advanced BIM tools to generate construction drawings, schedules, and material takeoffs for ELV systems\nParticipate in project meetings and presentations, communicating complex technical information to stakeholders\n\nQualifications\n\nMinimum 5+ years of professional experience in BIM modeling and MEP coordination, with specific expertise in ELV systems\nAdvanced proficiency in BIM software platforms, including Autodesk Revit, Navisworks, and related modeling tools\nStrong knowledge of Electrical, Lighting, and Ventilation systems design, installation, and coordination\nDemonstrated expertise in 3D modeling, clash detection, and coordination workflows\nProficiency in AutoCAD and other design software\nComprehensive understanding of building codes, standards, and regulatory requirements applicable to ELV systems\nProven experience in leading technical teams and mentoring junior professionals\nStrong analytical and problem-solving skills with meticulous attention to detail\nExcellent organizational and project management capabilities\nProficiency in preparing technical documentation and BIM execution plans\nStrong communication and interpersonal skills with the ability to collaborate effectively across disciplines\nExperience with construction coordination and site implementation of BIM models\nFamiliarity with MEP systems integration and building performance analysis is preferred"
+            },
+            "indeedApply": {
+              "scopes": [
+                "DESKTOP",
+                "MOBILE"
+              ],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-379dbff9b7d3b3db",
+          "snippet": null,
+          "job": {
+            "key": "379dbff9b7d3b3db",
+            "url": "https://jobs.ericsson.com/careers/job/563121775958077?domain=ericsson.com",
+            "displayTitle": "AI Developer",
+            "normalizedTitle": "ai developer",
+            "language": "en",
+            "datePublished": 1778562000000,
+            "expired": false,
+            "source": {
+              "name": "Ericsson"
+            },
+            "employer": {
+              "name": "Ericsson",
+              "relativeCompanyPageUrl": "/cmp/Ericsson",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "http://www.ericsson.com/careers",
+                  "facebook": "https://www.facebook.com/ericssoncareers",
+                  "twitter": "https://twitter.com/ericssoncareers",
+                  "instagram": null
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "About this opportunity:\n\nWe are hiring a GenAI Developer Intern (Postgraduate) to contribute to the development of production-grade Generative AI applications on AWS : LLM services, RAG pipelines, multi-agent systems, and AI-driven RAN optimization solutions. You will participate in lifecycle management for prompts, embeddings, models, agent tools, and knowledge bases, implement safety guardrails and observability, and support AI governance while collaborating across backend, DevOps, and product teams. If you are passionate about building scalable, secure GenAI platforms on AWS cloud and want to apply your skills in a telecom R&D environment, this role is for you.\n\nWhat you will do:\n\nContribute to design and delivery of production-grade GenAI applications (LLM services, RAG pipelines, multi-agent systems) on AWS\nDevelop agentic AI workflows using LangChain, LangGraph, CrewAI, AutoGen, or OpenAI Agents SDK ; including tool-calling, planning, reflection, and human-in-the-loop patterns\nBuild and optimize Retrieval-Augmented Generation (RAG) pipelines: document ingestion, chunking strategies, embedding models, vector databases, hybrid search, and re-ranking\nImplement Model Context Protocol (MCP) integrations for standardized tool/resource exposure to LLMs\nImplement Agent-to-Agent (A2A) communication protocols for multi-agent orchestration\nSupport lifecycle management (LCM) for GenAI components: prompts, policies, agent tools, knowledge bases, embeddings, and model versions; assist with versioning, rollbacks, and documentation\nImplement guardrails, safety layers, and output validation for secure, controlled LLM usage\nBuild observability for GenAI workloads: structured logging, tracing, telemetry for prompt/response quality, retrieval metrics, and cost/latency dashboards\nDevelop and deploy GenAI microservices on AWS (Bedrock, SageMaker, Lambda, ECS/Fargate, S3, OpenSearch Serverless)\nWrite Infrastructure-as-Code (Terraform) for GenAI stack components on AWS\nApply GenAI and LLM capabilities to RAN/telecom use cases: network optimization, fault prediction, configuration management, and knowledge extraction from 3GPP specifications\nWrite clean, tested, production-quality Python code following software engineering best practices\nParticipate in Agile ceremonies (sprint planning, daily standups, retrospectives) and code reviews\nCollaborate with cross-functional teams (backend, frontend, DevOps, data engineering, product) to deliver end-to-end AI features\nThe skills you bring:\n\nEducation\n\nRecent postgraduate (Master’s or PhD) in Computer Science, Computer Engineering, AI/ML, or related engineering discipline, with a strong foundation in algorithms, data structures, software engineering, and mathematics (linear algebra, probability, statistics).\n\nGenerative AI & LLM Skills (Required)\n\nHands-on experience building applications with Large Language Models, including use of orchestration frameworks such as\nLangChain, LangGraph, LlamaIndex, Semantic Kernel, AWS Strands, or AWS AgentCore.\nStrong understanding of RAG architectures, including chunking strategies (recursive, semantic, agentic), embedding models (OpenAI, Cohere, open-source), vector stores (Pinecone, Weaviate, Qdrant, ChromaDB, OpenSearch), and retrieval approaches (hybrid search, re-ranking, contextual compression).\nExperience with prompt and context engineering (system prompts, few-shot, chain-of-thought, ReAct), structured outputs (JSON mode, function calling, tool usage), guardrails, hooks, and skills.\nFamiliarity with agentic AI design patterns, LLM evaluation methods (automated metrics, LLM-as-judge, human evaluation, benchmark design, MAS frameworks), and emerging protocols such as MCP (tool/resource integration) and A2A (multi-agent communication).\n\nSoftware Engineering & Development Skills (Required)\n\nStrong Python proficiency (3.10+) including type hints, async/await, dataclasses, Pydantic v2, virtual environments, and package management (pip, poetry, uv).\nExperience building REST APIs (FastAPI/Flask), applying clean code principles, software design and architectural patterns (microservices, event-driven, API gateway), and version control (Git).\nExperience writing automated tests, working with CI/CD tools (GitHub Actions, GitLab CI, Jenkins), and understanding containerization (Docker) with basic orchestration concepts.\n\nAWS Cloud & SaaS Skills (Required)\n\nHands-on experience with AWS services such as EC2, S3, Lambda, ECS/Fargate, IAM, CloudWatch, API Gateway, and Step Functions, alongside AWS AI/ML tools (Bedrock, SageMaker, AWS Strands, AgentCore).\nUnderstanding of serverless and event-driven architectures, Infrastructure-as-Code (Terraform or AWS CDK), and cloud security best practices (IAM, least privilege, secrets management, VPC networking).\nAwareness of SaaS models, multi-tenancy patterns, and API-first design.\n\nRAN & Telecom Domain (Preferred)\n\nBasic understanding of mobile network architecture (RAN, Core, Transport) and 4G/5G concepts, with willingness to quickly learn telecom domain.\nInterest in applying AI/ML to network optimization, fault management, and automation, with knowledge of O-RAN and RIC concepts considered a strong plus.\n\nAdditional Preferred Qualifications\n\nExperience with LLM fine-tuning (LoRA, QLoRA, RLHF, DPO), multimodal AI (vision/audio) and multimodal RAG, as well as GraphRAG and graph databases.\nFamiliarity with observability tools (LangSmith, Langfuse, OpenTelemetry, Weights & Biases), data engineering, Agile/Scrum practices, and AI-assisted development workflows.\nContributions such as research publications, open-source work, or technical blogging in AI/ML/GenAI.\nKnowledge of AI security practices including prompt injection mitigation, PII handling, and data governance.\n\nWhy join Ericsson?At Ericsson, you´ll have an outstanding opportunity. The chance to use your skills and imagination to push the boundaries of what´s possible. To build solutions never seen before to some of the world’s toughest problems. You´ll be challenged, but you won’t be alone. You´ll be joining a team of diverse innovators, all driven to go beyond the status quo to craft what comes next.\n\nWhat happens once you apply?Click Here to find all you need to know about what our typical hiring process looks like.Encouraging a diverse and inclusive organization is core to our values at Ericsson, that's why we champion it in everything we do. We truly believe that by collaborating with people with different experiences we drive innovation, which is essential for our future growth. We encourage people from all backgrounds to apply and realize their full potential as part of our Ericsson team. Ericsson is proud to be an Equal Opportunity Employer. learn more.\n\nPrimary country and city: Egypt (EG) || Cairo\n\nReq ID: 784943"
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        },
+        {
+          "trackingKey": "5-fra1-0-1jpchc235hbb5802-fa388b4300f71ef0",
+          "snippet": null,
+          "job": {
+            "key": "fa388b4300f71ef0",
+            "url": "https://jobs.ericsson.com/careers/job/563121775958077?domain=ericsson.com",
+            "displayTitle": "AI Developer",
+            "normalizedTitle": "ai developer",
+            "language": "en",
+            "datePublished": 1778562000000,
+            "expired": false,
+            "source": {
+              "name": "Ericsson"
+            },
+            "employer": {
+              "name": "Ericsson",
+              "relativeCompanyPageUrl": "/cmp/Ericsson",
+              "dossier": {
+                "links": {
+                  "corporateWebsite": "http://www.ericsson.com/careers",
+                  "facebook": "https://www.facebook.com/ericssoncareers",
+                  "twitter": "https://twitter.com/ericssoncareers",
+                  "instagram": null
+                }
+              }
+            },
+            "location": {
+              "city": "القاهرة",
+              "admin1Name": "محافظة القاهرة",
+              "countryCode": "EG",
+              "countryName": "مصر",
+              "formatted": {
+                "long": "Cairo",
+                "short": "Cairo"
+              },
+              "latitude": 30.06263,
+              "longitude": 31.24967
+            },
+            "compensation": {
+              "formattedText": null,
+              "currencyCode": null
+            },
+            "description": {
+              "text": "About this opportunity:\n\nWe are hiring a GenAI Developer Intern (Postgraduate) to contribute to the development of production-grade Generative AI applications on AWS : LLM services, RAG pipelines, multi-agent systems, and AI-driven RAN optimization solutions. You will participate in lifecycle management for prompts, embeddings, models, agent tools, and knowledge bases, implement safety guardrails and observability, and support AI governance while collaborating across backend, DevOps, and product teams. If you are passionate about building scalable, secure GenAI platforms on AWS cloud and want to apply your skills in a telecom R&D environment, this role is for you.\n\nWhat you will do:\n\nContribute to design and delivery of production-grade GenAI applications (LLM services, RAG pipelines, multi-agent systems) on AWS\nDevelop agentic AI workflows using LangChain, LangGraph, CrewAI, AutoGen, or OpenAI Agents SDK ; including tool-calling, planning, reflection, and human-in-the-loop patterns\nBuild and optimize Retrieval-Augmented Generation (RAG) pipelines: document ingestion, chunking strategies, embedding models, vector databases, hybrid search, and re-ranking\nImplement Model Context Protocol (MCP) integrations for standardized tool/resource exposure to LLMs\nImplement Agent-to-Agent (A2A) communication protocols for multi-agent orchestration\nSupport lifecycle management (LCM) for GenAI components: prompts, policies, agent tools, knowledge bases, embeddings, and model versions; assist with versioning, rollbacks, and documentation\nImplement guardrails, safety layers, and output validation for secure, controlled LLM usage\nBuild observability for GenAI workloads: structured logging, tracing, telemetry for prompt/response quality, retrieval metrics, and cost/latency dashboards\nDevelop and deploy GenAI microservices on AWS (Bedrock, SageMaker, Lambda, ECS/Fargate, S3, OpenSearch Serverless)\nWrite Infrastructure-as-Code (Terraform) for GenAI stack components on AWS\nApply GenAI and LLM capabilities to RAN/telecom use cases: network optimization, fault prediction, configuration management, and knowledge extraction from 3GPP specifications\nWrite clean, tested, production-quality Python code following software engineering best practices\nParticipate in Agile ceremonies (sprint planning, daily standups, retrospectives) and code reviews\nCollaborate with cross-functional teams (backend, frontend, DevOps, data engineering, product) to deliver end-to-end AI features\nThe skills you bring:\n\nEducation\n\nRecent postgraduate (Master’s or PhD) in Computer Science, Computer Engineering, AI/ML, or related engineering discipline, with a strong foundation in algorithms, data structures, software engineering, and mathematics (linear algebra, probability, statistics).\n\nGenerative AI & LLM Skills (Required)\n\nHands-on experience building applications with Large Language Models, including use of orchestration frameworks such as\nLangChain, LangGraph, LlamaIndex, Semantic Kernel, AWS Strands, or AWS AgentCore.\nStrong understanding of RAG architectures, including chunking strategies (recursive, semantic, agentic), embedding models (OpenAI, Cohere, open-source), vector stores (Pinecone, Weaviate, Qdrant, ChromaDB, OpenSearch), and retrieval approaches (hybrid search, re-ranking, contextual compression).\nExperience with prompt and context engineering (system prompts, few-shot, chain-of-thought, ReAct), structured outputs (JSON mode, function calling, tool usage), guardrails, hooks, and skills.\nFamiliarity with agentic AI design patterns, LLM evaluation methods (automated metrics, LLM-as-judge, human evaluation, benchmark design, MAS frameworks), and emerging protocols such as MCP (tool/resource integration) and A2A (multi-agent communication).\n\nSoftware Engineering & Development Skills (Required)\n\nStrong Python proficiency (3.10+) including type hints, async/await, dataclasses, Pydantic v2, virtual environments, and package management (pip, poetry, uv).\nExperience building REST APIs (FastAPI/Flask), applying clean code principles, software design and architectural patterns (microservices, event-driven, API gateway), and version control (Git).\nExperience writing automated tests, working with CI/CD tools (GitHub Actions, GitLab CI, Jenkins), and understanding containerization (Docker) with basic orchestration concepts.\n\nAWS Cloud & SaaS Skills (Required)\n\nHands-on experience with AWS services such as EC2, S3, Lambda, ECS/Fargate, IAM, CloudWatch, API Gateway, and Step Functions, alongside AWS AI/ML tools (Bedrock, SageMaker, AWS Strands, AgentCore).\nUnderstanding of serverless and event-driven architectures, Infrastructure-as-Code (Terraform or AWS CDK), and cloud security best practices (IAM, least privilege, secrets management, VPC networking).\nAwareness of SaaS models, multi-tenancy patterns, and API-first design.\n\nRAN & Telecom Domain (Preferred)\n\nBasic understanding of mobile network architecture (RAN, Core, Transport) and 4G/5G concepts, with willingness to quickly learn telecom domain.\nInterest in applying AI/ML to network optimization, fault management, and automation, with knowledge of O-RAN and RIC concepts considered a strong plus.\n\nAdditional Preferred Qualifications\n\nExperience with LLM fine-tuning (LoRA, QLoRA, RLHF, DPO), multimodal AI (vision/audio) and multimodal RAG, as well as GraphRAG and graph databases.\nFamiliarity with observability tools (LangSmith, Langfuse, OpenTelemetry, Weights & Biases), data engineering, Agile/Scrum practices, and AI-assisted development workflows.\nContributions such as research publications, open-source work, or technical blogging in AI/ML/GenAI.\nKnowledge of AI security practices including prompt injection mitigation, PII handling, and data governance.\n\nWhy join Ericsson?At Ericsson, you´ll have an outstanding opportunity. The chance to use your skills and imagination to push the boundaries of what´s possible. To build solutions never seen before to some of the world’s toughest problems. You´ll be challenged, but you won’t be alone. You´ll be joining a team of diverse innovators, all driven to go beyond the status quo to craft what comes next.\n\nWhat happens once you apply?Click Here to find all you need to know about what our typical hiring process looks like.Encouraging a diverse and inclusive organization is core to our values at Ericsson, that's why we champion it in everything we do. We truly believe that by collaborating with people with different experiences we drive innovation, which is essential for our future growth. We encourage people from all backgrounds to apply and realize their full potential as part of our Ericsson team. Ericsson is proud to be an Equal Opportunity Employer. learn more.\n\nPrimary country and city: Egypt (EG) || Cairo\n\nReq ID: 784943"
+            },
+            "indeedApply": {
+              "scopes": [],
+              "applyLink": null
+            }
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "message": "indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        7,
+        "job",
+        "indeedApply",
+        "applyLink"
+      ],
+      "extensions": {
+        "subCode": "MISSING_PARAMETER",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "ERROR",
+        "service": "indeedapply-graphql-api",
+        "serviceName": "indeedapply-graphql-api"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[0]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        0,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[1]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        1,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[2]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        2,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[3]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        3,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[4]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        4,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[5]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        5,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[6]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        6,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[7]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        7,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[8]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        8,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    },
+    {
+      "message": "Exception while fetching data (/_entities[9]/snippet) : indeed-ctk must be provided",
+      "path": [
+        "jobSearch",
+        "results",
+        9,
+        "snippet"
+      ],
+      "extensions": {
+        "serviceName": "job-summary-service",
+        "code": "BAD_USER_INPUT",
+        "logLevel": "INFO",
+        "service": "job-summary-service"
+      }
+    }
+  ]
+}
